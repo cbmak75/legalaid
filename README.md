@@ -6,7 +6,7 @@ Live site: https://www.legalaid.dev
 
 ## About Legalaid
 
-Legalaid Ltd was founded by Chris Dias, solicitor and founding director of Lawyery, to bring grassroots AI tools to the legal profession. The thesis is simple: AI's potential in law is best realised by practitioners building for practitioners, not by corporate platforms built for enterprise procurement.
+Legalaid Ltd was founded by Chris Dias, solicitor and co-founder of [Lawyery](https://www.lawyery.co), to bring grassroots AI tools to the legal profession. The thesis is simple: AI's potential in law is best realised by practitioners building for practitioners, not by corporate platforms built for enterprise procurement.
 
 The focus so far has been immigration law, reflecting the founder's expertise, but the company is open to consultation and collaboration with other firms and other practice areas.
 
@@ -20,9 +20,11 @@ This site is a product index. Each tool lives in its own repo and its own domain
 - **uksettlement.com:** UK settlement rule-change impact check
 - **countersigned.ai:** compliance infrastructure for AI-assisted legal practice (coming soon)
 
+Related: [professed.ai](https://www.professed.ai), the manifesto and thesis on AI-native and AI-hybrid law.
+
 ## Founder
 
-Chris Dias qualified as a solicitor in 2001 and has worked in immigration law across Horsfield Menzies, Dias Solicitors, ALT Legal, Gunnercooke, Halebury, and now Lawyery Ltd (Holborn). He teaches the Level 2 Advanced Immigration Law course for Free Movement.
+Chris Dias began in immigration law as a paralegal in 1998 and qualified as a solicitor in October 2001, so has now been qualified for twenty five years, all of them in UK immigration. He is co-founder and director of [Lawyery Limited](https://www.lawyery.co) and Consultant Solicitor in the immigration department at Horsfield Menzies. Along the way he has practised at Douglass Lu Simon, Halebury, gunnercooke and ALT Legal, and ran his own firm, Dias Solicitors, before it became Lawyery. He teaches the Free Movement immigration courses at Level 1 and Level 2.
 
 ## Stack
 
@@ -32,4 +34,4 @@ Chris Dias qualified as a solicitor in 2001 and has worked in immigration law ac
 
 ## Disclaimer
 
-Legalaid Ltd is a technology company. None of its tools constitute regulated legal advice. For regulated advice, users are referred to Lawyery Ltd (SRA 8001894) or another SRA-regulated firm.
+Legalaid Ltd is a technology company. None of its tools constitute regulated legal advice. For regulated advice, users are referred to Lawyery Limited (SRA 8001894) or another SRA-regulated firm.
